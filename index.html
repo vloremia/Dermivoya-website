@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fcf8f7">
+  <title>Dermivoya — A private skin journal for everyday life</title>
+  <meta name="description" content="Make photo check-ins, write notes, track daily routines and plan skincare spending in Dermivoya. Your journal stays on your device. Coming to iOS and Android.">
+  <meta property="og:title" content="Dermivoya — Your skin, in your own words.">
+  <meta property="og:description" content="A private skin journal for photo check-ins and everyday routines.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/portrait.webp">
+  <link rel="icon" href="favicon.png">
+  <link rel="apple-touch-icon" href="assets/icon.png">
+  <link rel="preload" href="assets/portrait.webp" as="image">
+  <link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="spark" viewBox="0 0 32 32"><path d="M16 0C18 12 20 14 32 16 20 18 18 20 16 32 14 20 12 18 0 16 12 14 14 12 16 0" stroke="none" fill="currentColor"/></symbol>
+  <symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 5v2"/></symbol>
+  <symbol id="camera" viewBox="0 0 24 24"><path d="M3 6h4l2-3h6l2 3h4a1 1 0 0 1 1 1v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="4.25"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M4 19V5a3 3 0 0 1 3-3h13v20H7a3 3 0 0 1 0-6h13M9 7h6m-6 4h4"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></symbol>
+  <symbol id="bag" viewBox="0 0 24 24"><path d="M4 7h16l1.5 13A1.7 1.7 0 0 1 20 22H4a1.7 1.7 0 0 1-1.5-2ZM8 10V6a4 4 0 0 1 8 0v4"/></symbol>
+</svg>
+  <header class="wrap header">
+    <a class="brand" href="./" aria-label="Dermivoya home"><img src="assets/icon.png" alt="" width="42" height="42">Dermivoya</a>
+    <nav id="navigation" aria-label="Main"><a href="#tour">App tour</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a></nav>
+    <a class="support-link" href="support.html">Get support <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <button class="menu" aria-label="Toggle navigation" aria-controls="navigation" aria-expanded="false" hidden><span></span><span></span></button>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="title">
+      <div class="copy">
+        <p class="eyebrow"><svg aria-hidden="true"><use href="#spark"/></svg> A private skin journal</p>
+        <h1 id="title">Your skin,<br> in your <em>own</em><br> <em>words.</em></h1>
+        <p class="lede">Capture a moment, jot down how your skin feels, and follow your routine. All in one journal that stays on your device.</p>
+        <a class="primary" href="#tour">Explore the app <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <p class="availability"><span aria-hidden="true"></span>Coming soon to iOS and Android</p>
+      </div>
+      <div class="art">
+        <img class="portrait" src="assets/portrait.webp" width="1254" height="1254" fetchpriority="high" alt="A woman smiling in soft sunlight with her fingertips resting on her cheek.">
+        <div class="phone hero-phone"><img src="assets/home.webp" width="780" height="1688" alt="Dermivoya home screen showing a daily check-in and skincare routine."></div>
+        <svg class="pair" viewBox="0 0 76 64" aria-hidden="true"><use href="#spark" x="0" y="9" width="55" height="55"/><use href="#spark" x="48" y="0" width="25" height="25"/></svg>
+      </div>
+    </section>
+    <section id="tour" class="tour wrap" aria-labelledby="tour-title">
+      <div class="tour-copy">
+        <p class="eyebrow"><svg aria-hidden="true"><use href="#spark"/></svg> Inside Dermivoya</p>
+        <h2 id="tour-title">A little time<br> for <em>yourself.</em></h2>
+        <div class="steps">
+          <details open data-screen="scan" name="tour" data-alt="Face alignment guide showing where the four areas of a photo are sampled.">
+            <summary><svg aria-hidden="true"><use href="#camera"/></svg>Check in with a photo</summary>
+            <p>Choose a photo or take a selfie. Line up the guide to see how much the brightness varies across four areas. Save the numbers alongside a note about your day.</p>
+          </details>
+          <details data-screen="journal" name="tour" data-alt="Skin journal showing the latest photo measurements, a note and a texture trend.">
+            <summary><svg aria-hidden="true"><use href="#book"/></svg>Look back at your notes</summary>
+            <p>Revisit a day in History or compare the last seven check-ins. Similar lighting and framing make it easier to compare photos over time.</p>
+          </details>
+          <details data-screen="home" name="tour" data-alt="Home view with editable daily routine steps and a progress count.">
+            <summary><svg aria-hidden="true"><use href="#sun"/></svg>Make a daily routine</summary>
+            <p>Give each of the three steps your own name. Tick them off as you go and see how many days in a row you’ve finished your routine.</p>
+          </details>
+          <details data-screen="products" name="tour" data-alt="Product categories with morning and evening filters and editable shopping budgets.">
+            <summary><svg aria-hidden="true"><use href="#bag"/></svg>Plan your skincare spending</summary>
+            <p>Browse morning and evening essentials, set your own budgets in Australian dollars and save a shopping list for your next trip.</p>
+          </details>
+        </div>
+      </div>
+      <div class="demo">
+        <div class="phone"><img id="screen" src="assets/scan.webp" width="780" height="1688" loading="lazy" alt="Face alignment guide showing where the four areas of a photo are sampled."></div>
+        <div class="pager" hidden>
+          <button aria-label="Previous screen" data-move="-1"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          <span id="count" aria-live="polite">01 / 04</span>
+          <button aria-label="Next screen" data-move="1"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+      </div>
+    </section>
+    <section id="privacy" class="privacy">
+      <div class="wrap">
+        <p class="eyebrow"><svg aria-hidden="true"><use href="#lock"/></svg> Privacy by design</p>
+        <h2>Your journal stays <em>with you.</em></h2>
+        <p>Photos are processed on your device. Dermivoya keeps the measurements and notes you choose to save in an encrypted mobile journal. It leaves the original photo out of your journal. No account or cloud sync is required.</p>
+        <a href="privacy.html" class="text-link">Read the privacy policy <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+    <section id="faq" class="wrap faq" aria-labelledby="questions">
+      <div>
+        <p class="eyebrow"><svg aria-hidden="true"><use href="#spark"/></svg> FAQ</p>
+        <h2 id="questions">A few <em>questions.</em></h2>
+        <a href="support.html" class="text-link">Visit support <svg class="diagonal" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <div>
+        <details><summary>When can I download Dermivoya?</summary><p>The iOS and Android apps are in testing. Store links will appear here when they’re available.</p></details>
+        <details><summary>What do the percentages mean?</summary><p>They show how many pixels in each area have a strong change in brightness nearby. Lighting, angle and focus affect the result. Higher or lower numbers have no health meaning. Dermivoya cannot diagnose a skin condition.</p></details>
+        <details><summary>Can I use it without the camera?</summary><p>Yes. Choose an image from your library for a check-in, or skip photos entirely and use the daily routine and shopping tools.</p></details>
+        <details><summary>Where do my photos go?</summary><p>The app analyses photos locally and leaves them out of saved entries. The original may stay in your photo library, and your camera or system picker may keep separate copies.</p></details>
+        <details><summary>Can I delete my data?</summary><p>Open a check-in in History to edit its note or delete the entry. To clear the whole journal, go to Profile, choose Privacy and data, then tap Erase all data and confirm. There is no cloud recovery.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">
+    <a class="brand" href="./"><img alt="" src="assets/icon.png" width="34" height="34">Dermivoya</a>
+    <a href="privacy.html">Privacy policy</a><a href="support.html">Support</a><a href="mailto:support@realboss.ai">support@realboss.ai</a>
+  </div></footer>
+</body>
+</html>
