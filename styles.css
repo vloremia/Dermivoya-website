@@ -149,3 +149,5 @@ footer a:hover{color:white}
  :root{scroll-behavior:auto}
  *{transition:none!important}
 }
+.document .updated{font-size:.94rem;color:var(--violet);font-weight:600}
+.document .contact{display:inline-block;font-size:clamp(1.15rem,4vw,1.6rem);padding:10px 0;font-weight:600;text-underline-offset:5px}
