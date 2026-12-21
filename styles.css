@@ -119,7 +119,6 @@ footer a:hover{color:white}
  .eyebrow{font-size:.68rem;gap:7px;letter-spacing:.13em}
  .copy .eyebrow{justify-content:center}
  h1{font-size:clamp(3.2rem,12.7vw,4.65rem);margin:19px auto;line-height:1.03}
- h1 br:nth-of-type(2){display:none}
  .lede{margin:auto;font-size:1rem;max-width:370px}
  .primary{margin:24px auto 16px;padding:15px 23px}
  .availability{justify-content:center;font-size:.77rem}
